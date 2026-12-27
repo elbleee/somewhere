@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "somewhere",
+  "short_name": "somewhere",
+  "description": "A visual, tactile place for everything on your mind.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#3a2418",
+  "theme_color": "#3a2418",
+  "orientation": "any",
+  "icons": [
+    { "src": "/somewhere-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
