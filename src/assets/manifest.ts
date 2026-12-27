@@ -10,6 +10,9 @@ import folderSage from "./folders/folder-sage.svg";
 import folderSand from "./folders/folder-sand.svg";
 import folderRose from "./folders/folder-rose.svg";
 import folderCream from "./folders/folder-cream.svg";
+import folderClassic from "./folders/folder-classic.svg";
+import folderLinen from "./folders/folder-linen.svg";
+import folderStamped from "./folders/folder-stamped.svg";
 
 
 
@@ -50,10 +53,11 @@ export const deskSurfaces = {
 } as const;
 
 export const collectionFinishes = [
-  { id: "linen", label: "Natural linen", src: folderCream, family: "neutral" },
-  { id: "sage", label: "Sage", src: folderSage, family: "natural" },
-  { id: "sand", label: "Sand", src: folderSand, family: "warm" },
-  { id: "rose", label: "Dusty rose", src: folderRose, family: "warm" }
+  { id: "classic", label: "Classic", src: folderClassic, family: "neutral" },
+  { id: "fiber", label: "Fiber", src: folderCream, family: "neutral" },
+  { id: "textured", label: "Textured", src: folderSand, family: "warm" },
+  { id: "linen", label: "Linen", src: folderLinen, family: "neutral" },
+  { id: "stamped", label: "Stamped stock", src: folderStamped, family: "warm" }
 ] as const;
 
 export const paperFinishes = [
