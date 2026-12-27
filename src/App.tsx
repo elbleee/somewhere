@@ -172,14 +172,19 @@ function App() {
   const objectArtwork = (item: SceneObject) => {
     if (item.kind === "collection") {
       const defaultFolderFinish: Record<string, string> = {
-        ideas: "linen",
-        yard: "sage",
-        work: "rose"
+        ideas: "textured",
+        yard: "fiber",
+        work: "classic",
+        inspiration: "linen",
+        someday: "stamped"
       };
       const legacyFinishAliases: Record<string, string> = {
         blue: "linen",
-        cream: "sand",
-        olive: "sage"
+        cream: "fiber",
+        olive: "textured",
+        sage: "fiber",
+        rose: "stamped",
+        sand: "textured"
       };
       const savedFinish = item.appearance?.finishId;
       const finishId = savedFinish ? (legacyFinishAliases[savedFinish] ?? savedFinish) : undefined;
